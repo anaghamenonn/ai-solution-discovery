@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local env / secrets
+.env
+
+# Local file storage + sqlite dev db (created at runtime)
+storage/
+
+# Test artifacts
+.pytest_cache/
+
+# Alembic
+alembic/versions/__pycache__/

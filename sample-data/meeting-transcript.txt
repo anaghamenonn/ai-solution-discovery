@@ -1,0 +1,66 @@
+Discovery Call — Nova Retail Group
+Date: 2026-06-02
+Attendees: Sarah Whitfield (Operations Manager, Nova Retail Group), Alex Chen (ATCON Global)
+
+Alex: Thanks for making time today, Sarah. To start, can you walk me through why
+you reached out to us?
+
+Sarah: Sure. Our biggest headache right now is how we handle employee requests --
+things like leave, expense reimbursements, new equipment, and IT access. It's
+become completely unmanageable as we've grown. We were 40 people two years ago,
+we're 160 now, and the process hasn't changed at all.
+
+Alex: What does the process look like today?
+
+Sarah: Honestly, it depends on the employee. Most people email their direct
+manager, but a lot of our warehouse and retail staff just WhatsApp their manager
+instead because it's faster for them. The manager is supposed to then log the
+request into a shared Excel sheet -- we call it the "Employee Requests Tracker."
+From there, anything involving money, so expense reimbursements mostly, gets
+forwarded to Finance. Equipment and IT access requests get forwarded to our
+Operations team to action.
+
+Alex: Who actually approves a request?
+
+Sarah: For day-to-day things like leave, the direct manager approves it, that's
+final. For anything above $500, or anything unusual, it goes to me for final
+sign-off before Finance processes it.
+
+Alex: And how do employees know the status of their request?
+
+Sarah: That's part of the problem -- they don't, really. They usually just message
+their manager again asking "did you see my request?" We don't have any kind of
+status tracking employees can check themselves.
+
+Alex: What pain points are you personally feeling most?
+
+Sarah: A few things. First, because requests come in through email AND WhatsApp,
+managers sometimes log the same request twice in the tracker, or forget to log
+it at all. Second, the Excel sheet isn't shared in real time properly -- we've
+had two versions get out of sync more than once, which caused a leave request
+to get approved twice by different people, or missed completely. Third, there's
+just no visibility for me as Operations Manager into what's pending across the
+whole company. I have to manually ask each manager for their part of the sheet
+and combine them, usually every Friday.
+
+Alex: If we could build you something new, what would "good" look like?
+
+Sarah: Employees should be able to submit a request in one place, see its status,
+and get notified when it's approved or rejected. Managers should see a simple
+queue of what's waiting on them. And I'd like a dashboard, even a basic one,
+showing totals by category and status so I'm not compiling Excel by hand every
+week. It also needs to work well on a phone -- a lot of our staff don't sit at a
+desk.
+
+Alex: Are there specific request categories we should support?
+
+Sarah: The main ones are leave, expense reimbursement, equipment requests (like a
+new laptop or uniform), and IT access requests, like needing access to a system.
+Occasionally something else comes up that doesn't fit those, so we'd want an
+"other" category too.
+
+Alex: Understood. Last question for today -- is there a hard deadline or budget
+range we should be designing around?
+
+Sarah: Not yet, honestly -- that's still being finalized with our finance team,
+so I can't give you a number today. I just want to see a working concept first.

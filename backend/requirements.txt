@@ -1,0 +1,32 @@
+# Web framework
+fastapi==0.141.1
+uvicorn[standard]==0.52.2
+python-multipart==0.0.32
+
+# Data validation / settings
+pydantic==2.13.4
+pydantic-settings==2.15.0
+
+# Database
+SQLAlchemy==2.0.52
+alembic==1.19.1
+psycopg2-binary==2.9.12
+
+# Document parsing
+pymupdf==1.28.2
+python-docx==1.2.0
+beautifulsoup4==4.15.0
+httpx==0.28.1
+lxml==6.1.1
+Pillow==12.3.0
+pytesseract==0.3.13
+
+# AI provider
+openai==3.0.0
+
+# Utilities
+python-dotenv==1.2.2
+
+# Testing
+pytest==9.1.1
+pytest-mock==3.15.1
